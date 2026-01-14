@@ -1,0 +1,7 @@
+local.env
+__pycache__/
+Include
+Lib
+Scripts
+share
+kite_token.json

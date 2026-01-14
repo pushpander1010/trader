@@ -1,0 +1,6 @@
+from tools import make_chatgpt_model,make_cohere_model,make_g4f_model,make_gemini_model,make_groq_model,make_github_model,make_nvidia_model,make_mistral_model,make_ollama_model,make_openrouter_model,make_pollinations_model,intraday_routine
+from dotenv import load_dotenv
+import os
+load_dotenv()
+
+intraday_routine(model=make_groq_model())
